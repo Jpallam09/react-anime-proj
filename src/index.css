@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+.movieContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.movieCard {
+  justify-items: end;
+  border: 1px solid;
+  width: 50vh;
+  max-width: 90%;
+  height: 50vh;
+}
+
+.movieCard h1 {
+  margin-bottom: 5px;
+}
+.pattern {
+  @apply absolute inset-0 bg-linear-to-t from-black/70 to-black/30;
+}
+
+.classWrapper {
+  @apply relative z-10 text-center text-white px-4 sm:px-8 max-w-2xl mx-auto mt-40;
+}
+
+header h1 {
+  @apply text-4xl sm:text-5xl font-bold mb-4;
+}
+
+header h1 span {
+  @apply text-yellow-400;
+}
+
+main {
+  @apply relative w-full min-h-screen overflow-auto;
+}
