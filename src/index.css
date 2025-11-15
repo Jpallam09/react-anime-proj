@@ -19,6 +19,7 @@
 .movieCard h1 {
   margin-bottom: 5px;
 }
+
 .pattern {
   @apply absolute inset-0 bg-linear-to-t from-black/70 to-black/30;
 }
@@ -37,4 +38,25 @@ header h1 span {
 
 main {
   @apply relative w-full min-h-screen overflow-auto;
+
+  background: linear-gradient(
+    270deg,
+    #0f2027,
+    #203a43,
+    #2c5364,
+    rgb(28, 2, 53)
+  );
+
+  background-size: 200% 200%;
+  animation: gradientMove 15s ease infinite;
+}
+
+@keyframes gradientMove {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
 }
